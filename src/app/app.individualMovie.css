@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+.movie-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform .2s ease, box-shadow .2s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-family: "Poppins", sans-serif;
+    overflow: hidden;
+    height: 750px;
+
+}
+
+.movie-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.movie-image {
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.movie-title {
+    margin: 8px 0 4px;
+    font-size: 1.6rem;
+    font-weight: 400;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.movie-overview {
+    font-size: 0.9rem;
+    color: #444;
+}
+
+.movie-genres {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.movie-genres li {
+    background: #eee;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+}
+
+.movie-content {
+    overflow-y: auto;
+    margin-top: 8px;
+    padding-right: 6px;
+}
